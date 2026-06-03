@@ -1,0 +1,8 @@
+# 默认自动检测
+* text=auto
+
+# Python 脚本强制 LF（避免 Windows 下运行问题）
+*.py text eol=lf
+
+# Markdown 文件也推荐 LF
+*.md text eol=lf

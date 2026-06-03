@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tech Market AI Radar"
+  short_description: "收集科技、股票、AI 等热点新闻并生成带来源的情报简报。"
+  default_prompt: "收集过去24小时科技、股票和AI热点，去重、分级并输出中文简报，附来源链接、可信度和市场/产业影响。"
