@@ -172,6 +172,3 @@ cat items.json | python scripts/rank_news_items.py - --format markdown
 - 涉及股价、财报、政策和监管信息时，应优先核验原始文件
 - 输出中的市场影响分析仅供信息整理，不构成投资建议
 
-## License
-
-发布到 GitHub 前，建议根据你的使用计划补充 License。常见选择包括 MIT、Apache-2.0 或仅保留个人使用声明。
