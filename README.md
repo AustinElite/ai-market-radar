@@ -1,3 +1,5 @@
+
+
 # Tech Market AI Radar
 
 一个面向 Codex 的热点情报采集 Skill，用来收集、核验、去重、排序并总结科技、股票、AI、芯片、软件、互联网平台、宏观政策等领域的全网热点信息。
@@ -127,7 +129,10 @@ cp -R ./tech-market-ai-radar ~/.codex/skills/
 
 ## 使用排序脚本
 
-`scripts/rank_news_items.py` 只依赖 Python 标准库。
+`scripts/rank_news_items.py` 只依赖 Python 标准库。支持以下常用参数：
+- `--format`：输出格式，可选 `markdown` 或 `json`（默认 `markdown`）
+- `--limit`：返回条目数量上限（默认 `20`）
+- `--now`：指定 ISO 格式时间戳用于时效性打分（默认系统 UTC 时间）
 
 输入 JSON 数组：
 
@@ -171,4 +176,3 @@ cat items.json | python scripts/rank_news_items.py - --format markdown
 - 它不会替代专业投研、财务顾问或法律意见
 - 涉及股价、财报、政策和监管信息时，应优先核验原始文件
 - 输出中的市场影响分析仅供信息整理，不构成投资建议
-
